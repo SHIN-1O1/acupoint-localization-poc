@@ -1,0 +1,33 @@
+{
+  "_comment": "Bone names for a Rigify human meta-rig right hand. Edit to match your rig. landmark_bones maps MediaPipe index -> [bone, head|tail].",
+  "armature": "metarig",
+  "mesh": "Hand",
+  "camera": "Camera",
+  "left_hand": false,
+  "palm_bone": "hand.R",
+  "bend_axis": "X",
+  "landmark_bones": {
+    "0": ["hand.R", "head"],
+    "1": ["thumb.01.R", "head"], "2": ["thumb.02.R", "head"], "3": ["thumb.03.R", "head"], "4": ["thumb.03.R", "tail"],
+    "5": ["f_index.01.R", "head"], "6": ["f_index.02.R", "head"], "7": ["f_index.03.R", "head"], "8": ["f_index.03.R", "tail"],
+    "9": ["f_middle.01.R", "head"], "10": ["f_middle.02.R", "head"], "11": ["f_middle.03.R", "head"], "12": ["f_middle.03.R", "tail"],
+    "13": ["f_ring.01.R", "head"], "14": ["f_ring.02.R", "head"], "15": ["f_ring.03.R", "head"], "16": ["f_ring.03.R", "tail"],
+    "17": ["f_pinky.01.R", "head"], "18": ["f_pinky.02.R", "head"], "19": ["f_pinky.03.R", "head"], "20": ["f_pinky.03.R", "tail"]
+  },
+  "finger_chains": {
+    "thumb": ["thumb.01.R", "thumb.02.R", "thumb.03.R"],
+    "index": ["f_index.01.R", "f_index.02.R", "f_index.03.R"],
+    "middle": ["f_middle.01.R", "f_middle.02.R", "f_middle.03.R"],
+    "ring": ["f_ring.01.R", "f_ring.02.R", "f_ring.03.R"],
+    "pinky": ["f_pinky.01.R", "f_pinky.02.R", "f_pinky.03.R"]
+  },
+  "pose_limits_deg": {
+    "finger": [[0, 80], [0, 100], [0, 70]],
+    "thumb": [[-10, 30], [0, 50], [0, 70]],
+    "spread_sd": 6
+  },
+  "acupoint_groups": {
+    "LI4": "acu_LI4", "LI3": "acu_LI3", "SI3": "acu_SI3", "TE3": "acu_TE3",
+    "PC8": "acu_PC8", "HT8": "acu_HT8", "LU10": "acu_LU10"
+  }
+}

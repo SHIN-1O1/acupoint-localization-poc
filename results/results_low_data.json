@@ -1,0 +1,35 @@
+{
+  "10_train_subjects": {
+    "Prior_only_fitted": 3.848,
+    "NoPersonalization": 9.981,
+    "NoPersonalization_std": 0.556,
+    "w/o_prior": 4.745,
+    "w/o_prior_std": 0.16,
+    "w/o_L_anat": 3.822,
+    "w/o_L_anat_std": 0.005,
+    "Full": 3.834,
+    "Full_std": 0.009
+  },
+  "20_train_subjects": {
+    "Prior_only_fitted": 3.831,
+    "NoPersonalization": 5.475,
+    "NoPersonalization_std": 0.206,
+    "w/o_prior": 3.84,
+    "w/o_prior_std": 0.117,
+    "w/o_L_anat": 3.698,
+    "w/o_L_anat_std": 0.016,
+    "Full": 3.738,
+    "Full_std": 0.033
+  },
+  "40_train_subjects": {
+    "Prior_only_fitted": 3.825,
+    "NoPersonalization": 4.572,
+    "NoPersonalization_std": 0.049,
+    "w/o_prior": 3.33,
+    "w/o_prior_std": 0.033,
+    "w/o_L_anat": 3.573,
+    "w/o_L_anat_std": 0.071,
+    "Full": 3.63,
+    "Full_std": 0.025
+  }
+}

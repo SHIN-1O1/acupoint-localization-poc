@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+smoke/
+data/
+*.npz
+*.pt
+*.exr
+!results/*.json
+.DS_Store
+.ipynb_checkpoints/

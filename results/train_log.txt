@@ -1,0 +1,434 @@
+data: 8400 train / 1800 val / 1800 test frames, subject-disjoint, generated in 9.6s
+B1_fixed_rules           MDE3D 12.03 mm  PCK@5 10.4%
+Prior_only_fitted        MDE3D 3.82 mm  PCK@5 77.9%
+[NoPersonalization] seed 0
+    ep   5  val MDE3D 15.80 mm
+    ep  10  val MDE3D 5.87 mm
+    ep  15  val MDE3D 5.62 mm
+    ep  20  val MDE3D 4.99 mm
+    ep  25  val MDE3D 4.39 mm
+    ep  30  val MDE3D 4.24 mm
+    ep  35  val MDE3D 3.73 mm
+    ep  40  val MDE3D 3.72 mm
+    ep  45  val MDE3D 3.51 mm
+    ep  50  val MDE3D 3.45 mm
+    ep  55  val MDE3D 3.42 mm
+    ep  60  val MDE3D 3.40 mm
+  -> test MDE3D 3.50 mm  PCK@5 83.8%
+[NoPersonalization] seed 1
+    ep   5  val MDE3D 16.61 mm
+    ep  10  val MDE3D 7.00 mm
+    ep  15  val MDE3D 6.14 mm
+    ep  20  val MDE3D 4.70 mm
+    ep  25  val MDE3D 4.64 mm
+    ep  30  val MDE3D 4.19 mm
+    ep  35  val MDE3D 4.02 mm
+    ep  40  val MDE3D 3.64 mm
+    ep  45  val MDE3D 3.58 mm
+    ep  50  val MDE3D 3.48 mm
+    ep  55  val MDE3D 3.44 mm
+    ep  60  val MDE3D 3.42 mm
+  -> test MDE3D 3.50 mm  PCK@5 83.6%
+[NoPersonalization] seed 2
+    ep   5  val MDE3D 16.87 mm
+    ep  10  val MDE3D 8.12 mm
+    ep  15  val MDE3D 6.54 mm
+    ep  20  val MDE3D 5.24 mm
+    ep  25  val MDE3D 4.98 mm
+    ep  30  val MDE3D 4.20 mm
+    ep  35  val MDE3D 4.04 mm
+    ep  40  val MDE3D 3.69 mm
+    ep  45  val MDE3D 3.57 mm
+    ep  50  val MDE3D 3.50 mm
+    ep  55  val MDE3D 3.46 mm
+    ep  60  val MDE3D 3.44 mm
+  -> test MDE3D 3.55 mm  PCK@5 82.4%
+[Full] seed 0
+    ep   5  val MDE3D 3.70 mm
+    ep  10  val MDE3D 4.03 mm
+    ep  15  val MDE3D 4.90 mm
+    ep  20  val MDE3D 3.51 mm
+    ep  25  val MDE3D 3.28 mm
+    ep  30  val MDE3D 3.17 mm
+    ep  35  val MDE3D 3.19 mm
+    ep  40  val MDE3D 3.01 mm
+    ep  45  val MDE3D 3.00 mm
+    ep  50  val MDE3D 2.95 mm
+    ep  55  val MDE3D 2.94 mm
+    ep  60  val MDE3D 2.94 mm
+  -> test MDE3D 3.03 mm  PCK@5 90.8%
+[Full] seed 1
+    ep   5  val MDE3D 3.71 mm
+    ep  10  val MDE3D 3.88 mm
+    ep  15  val MDE3D 4.22 mm
+    ep  20  val MDE3D 3.40 mm
+    ep  25  val MDE3D 3.21 mm
+    ep  30  val MDE3D 3.10 mm
+    ep  35  val MDE3D 3.20 mm
+    ep  40  val MDE3D 3.01 mm
+    ep  45  val MDE3D 3.14 mm
+    ep  50  val MDE3D 2.94 mm
+    ep  55  val MDE3D 2.91 mm
+    ep  60  val MDE3D 2.91 mm
+  -> test MDE3D 3.02 mm  PCK@5 90.9%
+[Full] seed 2
+    ep   5  val MDE3D 3.66 mm
+    ep  10  val MDE3D 4.61 mm
+    ep  15  val MDE3D 3.99 mm
+    ep  20  val MDE3D 3.54 mm
+    ep  25  val MDE3D 3.44 mm
+    ep  30  val MDE3D 3.17 mm
+    ep  35  val MDE3D 3.25 mm
+    ep  40  val MDE3D 3.11 mm
+    ep  45  val MDE3D 3.04 mm
+    ep  50  val MDE3D 2.99 mm
+    ep  55  val MDE3D 2.98 mm
+    ep  60  val MDE3D 2.97 mm
+  -> test MDE3D 3.06 mm  PCK@5 90.6%
+[w/o_prior] seed 0
+    ep   5  val MDE3D 5.29 mm
+    ep  10  val MDE3D 5.01 mm
+    ep  15  val MDE3D 4.07 mm
+    ep  20  val MDE3D 3.54 mm
+    ep  25  val MDE3D 3.44 mm
+    ep  30  val MDE3D 3.63 mm
+    ep  35  val MDE3D 3.08 mm
+    ep  40  val MDE3D 3.07 mm
+    ep  45  val MDE3D 2.97 mm
+    ep  50  val MDE3D 2.96 mm
+    ep  55  val MDE3D 2.94 mm
+    ep  60  val MDE3D 2.93 mm
+  -> test MDE3D 3.02 mm  PCK@5 90.8%
+[w/o_prior] seed 1
+    ep   5  val MDE3D 5.41 mm
+    ep  10  val MDE3D 4.35 mm
+    ep  15  val MDE3D 4.58 mm
+    ep  20  val MDE3D 4.39 mm
+    ep  25  val MDE3D 3.27 mm
+    ep  30  val MDE3D 3.04 mm
+    ep  35  val MDE3D 3.11 mm
+    ep  40  val MDE3D 3.06 mm
+    ep  45  val MDE3D 3.01 mm
+    ep  50  val MDE3D 2.96 mm
+    ep  55  val MDE3D 2.93 mm
+    ep  60  val MDE3D 2.93 mm
+  -> test MDE3D 3.04 mm  PCK@5 90.5%
+[w/o_prior] seed 2
+    ep   5  val MDE3D 4.94 mm
+    ep  10  val MDE3D 5.30 mm
+    ep  15  val MDE3D 4.03 mm
+    ep  20  val MDE3D 4.44 mm
+    ep  25  val MDE3D 3.55 mm
+    ep  30  val MDE3D 3.14 mm
+    ep  35  val MDE3D 3.08 mm
+    ep  40  val MDE3D 3.03 mm
+    ep  45  val MDE3D 2.98 mm
+    ep  50  val MDE3D 2.94 mm
+    ep  55  val MDE3D 2.93 mm
+    ep  60  val MDE3D 2.93 mm
+  -> test MDE3D 3.02 mm  PCK@5 91.1%
+[w/o_profile] seed 0
+    ep   5  val MDE3D 3.77 mm
+    ep  10  val MDE3D 4.11 mm
+    ep  15  val MDE3D 4.11 mm
+    ep  20  val MDE3D 3.62 mm
+    ep  25  val MDE3D 3.29 mm
+    ep  30  val MDE3D 3.21 mm
+    ep  35  val MDE3D 3.09 mm
+    ep  40  val MDE3D 2.97 mm
+    ep  45  val MDE3D 2.93 mm
+    ep  50  val MDE3D 2.91 mm
+    ep  55  val MDE3D 2.90 mm
+    ep  60  val MDE3D 2.89 mm
+  -> test MDE3D 2.98 mm  PCK@5 91.4%
+[w/o_profile] seed 1
+    ep   5  val MDE3D 3.70 mm
+    ep  10  val MDE3D 4.80 mm
+    ep  15  val MDE3D 4.18 mm
+    ep  20  val MDE3D 3.44 mm
+    ep  25  val MDE3D 3.29 mm
+    ep  30  val MDE3D 3.13 mm
+    ep  35  val MDE3D 3.11 mm
+    ep  40  val MDE3D 3.01 mm
+    ep  45  val MDE3D 2.97 mm
+    ep  50  val MDE3D 2.93 mm
+    ep  55  val MDE3D 2.91 mm
+    ep  60  val MDE3D 2.90 mm
+  -> test MDE3D 2.99 mm  PCK@5 91.5%
+[w/o_profile] seed 2
+    ep   5  val MDE3D 3.70 mm
+    ep  10  val MDE3D 4.89 mm
+    ep  15  val MDE3D 4.15 mm
+    ep  20  val MDE3D 3.71 mm
+    ep  25  val MDE3D 3.37 mm
+    ep  30  val MDE3D 3.22 mm
+    ep  35  val MDE3D 3.12 mm
+    ep  40  val MDE3D 3.05 mm
+    ep  45  val MDE3D 2.98 mm
+    ep  50  val MDE3D 2.94 mm
+    ep  55  val MDE3D 2.93 mm
+    ep  60  val MDE3D 2.93 mm
+  -> test MDE3D 3.01 mm  PCK@5 91.4%
+[w/o_L_anat] seed 0
+    ep   5  val MDE3D 3.73 mm
+    ep  10  val MDE3D 3.73 mm
+    ep  15  val MDE3D 4.71 mm
+    ep  20  val MDE3D 3.93 mm
+    ep  25  val MDE3D 3.38 mm
+    ep  30  val MDE3D 3.14 mm
+    ep  35  val MDE3D 3.05 mm
+    ep  40  val MDE3D 2.90 mm
+    ep  45  val MDE3D 2.84 mm
+    ep  50  val MDE3D 2.79 mm
+    ep  55  val MDE3D 2.78 mm
+    ep  60  val MDE3D 2.77 mm
+  -> test MDE3D 2.82 mm  PCK@5 93.8%
+[w/o_L_anat] seed 1
+    ep   5  val MDE3D 3.67 mm
+    ep  10  val MDE3D 4.06 mm
+    ep  15  val MDE3D 5.17 mm
+    ep  20  val MDE3D 3.61 mm
+    ep  25  val MDE3D 3.30 mm
+    ep  30  val MDE3D 3.18 mm
+    ep  35  val MDE3D 3.08 mm
+    ep  40  val MDE3D 2.97 mm
+    ep  45  val MDE3D 2.92 mm
+    ep  50  val MDE3D 2.83 mm
+    ep  55  val MDE3D 2.81 mm
+    ep  60  val MDE3D 2.80 mm
+  -> test MDE3D 2.85 mm  PCK@5 93.7%
+[w/o_L_anat] seed 2
+    ep   5  val MDE3D 3.94 mm
+    ep  10  val MDE3D 4.15 mm
+    ep  15  val MDE3D 3.69 mm
+    ep  20  val MDE3D 3.40 mm
+    ep  25  val MDE3D 3.43 mm
+    ep  30  val MDE3D 3.11 mm
+    ep  35  val MDE3D 3.09 mm
+    ep  40  val MDE3D 3.03 mm
+    ep  45  val MDE3D 2.91 mm
+    ep  50  val MDE3D 2.85 mm
+    ep  55  val MDE3D 2.84 mm
+    ep  60  val MDE3D 2.83 mm
+  -> test MDE3D 2.88 mm  PCK@5 93.3%
+{
+  "B1_fixed_rules": {
+    "MDE3D_mm": 12.031,
+    "RMSE3D_mm": 13.339,
+    "MDE2D_px": 14.053,
+    "NME_pct": 11.921,
+    "PCK5mm": 10.357,
+    "PCK10mm": 42.579,
+    "MDE_small_hands": 10.766,
+    "MDE_large_hands": 13.443,
+    "MDE_occluded": 12.334,
+    "MDE_clean": 11.935,
+    "per_point_mm": {
+      "LI4": 19.18,
+      "LI3": 13.57,
+      "SI3": 18.39,
+      "TE3": 5.66,
+      "PC8": 6.47,
+      "HT8": 7.97,
+      "LU10": 12.99
+    }
+  },
+  "Prior_only_fitted": {
+    "MDE3D_mm": 3.819,
+    "RMSE3D_mm": 4.303,
+    "MDE2D_px": 3.768,
+    "NME_pct": 3.802,
+    "PCK5mm": 77.905,
+    "PCK10mm": 98.976,
+    "MDE_small_hands": 3.595,
+    "MDE_large_hands": 3.968,
+    "MDE_occluded": 4.159,
+    "MDE_clean": 3.712,
+    "per_point_mm": {
+      "LI4": 4.29,
+      "LI3": 3.58,
+      "SI3": 3.83,
+      "TE3": 3.33,
+      "PC8": 3.54,
+      "HT8": 3.4,
+      "LU10": 4.75
+    }
+  },
+  "NoPersonalization": {
+    "MDE3D_mm": 3.517,
+    "MDE3D_mm_std": 0.025,
+    "RMSE3D_mm": 3.913,
+    "RMSE3D_mm_std": 0.03,
+    "MDE2D_px": 3.432,
+    "MDE2D_px_std": 0.028,
+    "NME_pct": 3.496,
+    "NME_pct_std": 0.025,
+    "PCK5mm": 83.265,
+    "PCK5mm_std": 0.61,
+    "PCK10mm": 99.429,
+    "PCK10mm_std": 0.045,
+    "MDE_small_hands": 3.288,
+    "MDE_small_hands_std": 0.026,
+    "MDE_large_hands": 3.731,
+    "MDE_large_hands_std": 0.023,
+    "MDE_occluded": 3.952,
+    "MDE_occluded_std": 0.049,
+    "MDE_clean": 3.38,
+    "MDE_clean_std": 0.019,
+    "per_point_mm": {
+      "LI4": 3.8,
+      "LI3": 3.39,
+      "SI3": 3.67,
+      "TE3": 3.32,
+      "PC8": 3.38,
+      "HT8": 3.49,
+      "LU10": 3.57
+    }
+  },
+  "Full": {
+    "MDE3D_mm": 3.035,
+    "MDE3D_mm_std": 0.017,
+    "RMSE3D_mm": 3.357,
+    "RMSE3D_mm_std": 0.021,
+    "MDE2D_px": 2.941,
+    "MDE2D_px_std": 0.022,
+    "NME_pct": 3.02,
+    "NME_pct_std": 0.017,
+    "PCK5mm": 90.78,
+    "PCK5mm_std": 0.127,
+    "PCK10mm": 99.923,
+    "PCK10mm_std": 0.046,
+    "MDE_small_hands": 2.868,
+    "MDE_small_hands_std": 0.019,
+    "MDE_large_hands": 3.118,
+    "MDE_large_hands_std": 0.015,
+    "MDE_occluded": 3.33,
+    "MDE_occluded_std": 0.027,
+    "MDE_clean": 2.942,
+    "MDE_clean_std": 0.015,
+    "per_point_mm": {
+      "LI4": 3.08,
+      "LI3": 2.98,
+      "SI3": 3.35,
+      "TE3": 2.97,
+      "PC8": 2.89,
+      "HT8": 3.04,
+      "LU10": 2.95
+    },
+    "calibration": {
+      "spearman_sigma_vs_error": 0.141,
+      "sigma_occluded_over_clean": 1.032
+    }
+  },
+  "w/o_prior": {
+    "MDE3D_mm": 3.028,
+    "MDE3D_mm_std": 0.009,
+    "RMSE3D_mm": 3.354,
+    "RMSE3D_mm_std": 0.011,
+    "MDE2D_px": 2.917,
+    "MDE2D_px_std": 0.01,
+    "NME_pct": 3.011,
+    "NME_pct_std": 0.009,
+    "PCK5mm": 90.794,
+    "PCK5mm_std": 0.23,
+    "PCK10mm": 99.937,
+    "PCK10mm_std": 0.017,
+    "MDE_small_hands": 2.864,
+    "MDE_small_hands_std": 0.008,
+    "MDE_large_hands": 3.131,
+    "MDE_large_hands_std": 0.018,
+    "MDE_occluded": 3.382,
+    "MDE_occluded_std": 0.019,
+    "MDE_clean": 2.917,
+    "MDE_clean_std": 0.006,
+    "per_point_mm": {
+      "LI4": 3.12,
+      "LI3": 2.99,
+      "SI3": 3.3,
+      "TE3": 2.97,
+      "PC8": 2.86,
+      "HT8": 3.0,
+      "LU10": 2.96
+    }
+  },
+  "w/o_profile": {
+    "MDE3D_mm": 2.991,
+    "MDE3D_mm_std": 0.011,
+    "RMSE3D_mm": 3.307,
+    "RMSE3D_mm_std": 0.014,
+    "MDE2D_px": 2.927,
+    "MDE2D_px_std": 0.024,
+    "NME_pct": 2.977,
+    "NME_pct_std": 0.011,
+    "PCK5mm": 91.429,
+    "PCK5mm_std": 0.026,
+    "PCK10mm": 99.947,
+    "PCK10mm_std": 0.03,
+    "MDE_small_hands": 2.85,
+    "MDE_small_hands_std": 0.011,
+    "MDE_large_hands": 3.067,
+    "MDE_large_hands_std": 0.01,
+    "MDE_occluded": 3.317,
+    "MDE_occluded_std": 0.024,
+    "MDE_clean": 2.888,
+    "MDE_clean_std": 0.007,
+    "per_point_mm": {
+      "LI4": 3.08,
+      "LI3": 2.91,
+      "SI3": 3.29,
+      "TE3": 2.92,
+      "PC8": 2.82,
+      "HT8": 2.97,
+      "LU10": 2.93
+    }
+  },
+  "w/o_L_anat": {
+    "MDE3D_mm": 2.848,
+    "MDE3D_mm_std": 0.024,
+    "RMSE3D_mm": 3.138,
+    "RMSE3D_mm_std": 0.027,
+    "MDE2D_px": 2.79,
+    "MDE2D_px_std": 0.026,
+    "NME_pct": 2.837,
+    "NME_pct_std": 0.024,
+    "PCK5mm": 93.598,
+    "PCK5mm_std": 0.223,
+    "PCK10mm": 99.971,
+    "PCK10mm_std": 0.01,
+    "MDE_small_hands": 2.754,
+    "MDE_small_hands_std": 0.027,
+    "MDE_large_hands": 2.904,
+    "MDE_large_hands_std": 0.031,
+    "MDE_occluded": 3.16,
+    "MDE_occluded_std": 0.023,
+    "MDE_clean": 2.749,
+    "MDE_clean_std": 0.026,
+    "per_point_mm": {
+      "LI4": 2.86,
+      "LI3": 2.79,
+      "SI3": 3.17,
+      "TE3": 2.76,
+      "PC8": 2.73,
+      "HT8": 2.78,
+      "LU10": 2.83
+    }
+  },
+  "wilcoxon_per_subject_p": {
+    "Full_vs_B1_fixed_rules": 1.74e-16,
+    "Full_vs_Prior_only_fitted": 1.74e-16,
+    "Full_vs_NoPersonalization": 2.52e-16,
+    "Full_vs_w/o_prior": 0.602,
+    "Full_vs_w/o_profile": 0.327,
+    "Full_vs_w/o_L_anat": 2.16e-09
+  },
+  "setup": {
+    "subjects": 600,
+    "frames": 20,
+    "epochs": 60,
+    "seeds": 3,
+    "landmark_noise_mm": 2.5,
+    "annotation_noise_mm": 0.7,
+    "occlusion_rate": 0.25,
+    "minutes": 31.0
+  }
+}
